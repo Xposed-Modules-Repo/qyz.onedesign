@@ -1,3 +1,6 @@
+[![GitHub release](https://img.shields.io/github/release/Xposed-Modules-Repo/qyz.onedesign)](https://GitHub.com/Xposed-Modules-Repo/qyz.onedesign/releases/) 
+[![Github all releases](https://img.shields.io/github/downloads/Xposed-Modules-Repo/qyz.onedesign/total)](https://GitHub.com/Xposed-Modules-Repo/qyz.onedesign/releases/)
+
 # ⭐ OneDesign - OneUI 8.0 自定义增强框架
 
 ## 项目介绍
